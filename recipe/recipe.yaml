@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.1"
+  version: "0.9.0"
 
 package:
   name: guidellm
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/g/guidellm/guidellm-${{ version }}.tar.gz
-  sha256: 97d5f94d8b09273798935df2c277d95c6bf6da0e2abe08d4e0345ca40b0b328e
+  sha256: e1ec9fddcdc5836806b81094002ccbe18817ce5e4855fc513b23f5b5421c9775
 
 build:
   number: 0
